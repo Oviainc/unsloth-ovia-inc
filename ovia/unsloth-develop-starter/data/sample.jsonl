@@ -1,0 +1,12 @@
+{"instruction": "Reply to a client asking when the invoice is due.", "input": "", "output": "The invoice is due on receipt. The amount and reference are on the first page."}
+{"instruction": "Reply to a client asking to move a call to Friday.", "input": "", "output": "Friday works. The call moves to Friday at the same time, and a fresh invitation follows."}
+{"instruction": "Reply to a client asking whether work can start next week.", "input": "", "output": "Work can start next week once the signed quote and first payment are in."}
+{"instruction": "Reply to a client asking for a status update.", "input": "", "output": "The current step is finished and checked. The next step starts tomorrow, with an update at close of day."}
+{"instruction": "Reply to a client asking what the assessment covers.", "input": "", "output": "The assessment covers the current setup, the gaps that cost money, and a fixed price for the fix."}
+{"instruction": "Répondre à un client qui demande la date limite de la facture.", "input": "", "output": "La facture est payable à réception. Le montant et la référence figurent en première page."}
+{"instruction": "Répondre à un client qui veut déplacer un appel au vendredi.", "input": "", "output": "Vendredi convient. L'appel passe au vendredi à la même heure, avec une nouvelle invitation."}
+{"instruction": "Répondre à un client qui demande un point d'avancement.", "input": "", "output": "L'étape en cours est terminée et vérifiée. La suivante commence demain, avec un point en fin de journée."}
+{"instruction": "Responder a un cliente que pregunta por el vencimiento de la factura.", "input": "", "output": "La factura vence a la recepción. El importe y la referencia están en la primera página."}
+{"instruction": "Responder a un cliente que quiere mover una llamada al viernes.", "input": "", "output": "El viernes funciona. La llamada pasa al viernes a la misma hora, con una invitación nueva."}
+{"instruction": "Responder a un cliente que pide el estado del trabajo.", "input": "", "output": "La etapa actual está terminada y verificada. La siguiente empieza mañana, con un informe al final del día."}
+{"instruction": "Reply to a client asking whether data stays on their machine.", "input": "", "output": "The data stays on the machine. Nothing is uploaded, and the export file is the backup."}
